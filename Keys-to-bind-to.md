@@ -5,10 +5,10 @@
 ## Modifier keys 
 ### Keys that require an additional key to work
 * alt-[plus another one or two keys]
-* * alt-numpad-1
+** alt-numpad-1
 * control-[plus another one or two keys]
-* * control-click
-* * shift-control-click
+** control-click
+** shift-control-click
 * shift-[plus another one or two keys]
 
 ## Keys in more than one location 
